@@ -88,4 +88,3 @@ No logical reason!
 Perhaps a reference to the Chamber of Secrets in Harry Potter?
 
 and the Python language?
-## Version 1.0, 15 mai 2022
